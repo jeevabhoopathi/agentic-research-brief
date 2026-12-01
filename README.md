@@ -81,6 +81,14 @@ Rebuild the dashboard from whatever is already in `runs/`:
 ```powershell
 python -m agentic_brief monitor
 ```
+## Monitoring dashboard
+
+The monitoring dashboard summarizes agent runs, tool usage, errors,
+recovery behavior, latency, and evaluation results.
+
+![Monitoring dashboard overview](docs/monitoring-demo1.png.jpeg)
+
+![Monitoring dashboard evaluation results](docs/monitoring-demo2.png.jpeg)
 
 ## Tests
 
