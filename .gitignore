@@ -10,3 +10,4 @@ build/
 venv/
 .env.*
 !.env.example
+docs/SUBMISSION_ANSWERS.md
