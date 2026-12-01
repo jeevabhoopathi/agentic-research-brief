@@ -29,6 +29,21 @@ OPENAI_API_KEY=your-key
 OPENAI_BASE_URL=https://api.openai.com/v1
 OPENAI_MODEL=gpt-4o-mini
 ```
+### Option B: Run locally with Ollama (no API key required)
+
+If you prefer a local model, install [Ollama](https://ollama.com/) and download a model:
+
+```powershell
+ollama pull qwen2.5:7b
+```
+Then use these settings in your `.env` file instead of the OpenAI settings above:
+
+```text
+OPENAI_API_KEY=ollama
+OPENAI_BASE_URL=http://localhost:11434/v1
+OPENAI_MODEL=qwen2.5:7b
+```
+Make sure Ollama is running before starting the agent. The first run may take longer while the model loads.
 
 The same variables work with Groq, OpenRouter, or a local Ollama server. Examples are in `.env.example`. Existing environment variables override `.env`.
 
