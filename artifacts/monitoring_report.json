@@ -1,0 +1,217 @@
+{
+  "summary": {
+    "runs": 8,
+    "tool_calls": 29,
+    "tool_errors": 2,
+    "error_rate": 0.069,
+    "induced_failures": 2,
+    "recovered": 2,
+    "mean_latency_s": 468.588
+  },
+  "runs": [
+    {
+      "goal": "Research Python programming language and explain its history using public sources. Create a short research brief with sources.",
+      "model": "qwen2.5:7b",
+      "tools_used": [
+        "web_search",
+        "web_search",
+        "web_search"
+      ],
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "induced_failures": 0,
+      "recovered": false,
+      "finished": true,
+      "latency_s": 552.9,
+      "run_dir": "D:\\AI_agent\\agentic_research_brief\\runs\\20261201T084934Z-run"
+    },
+    {
+      "goal": "A team of 6 spends 18 dollars each on lunch and 7.50 dollars each on coffee. They also share one 40 dollar taxi. What is the grand total, and what does each person pay if the whole bill is split evenly? Use the calculator for the figures and show the expressions.",
+      "model": "qwen2.5:7b",
+      "tools_used": [
+        "calculator",
+        "calculator",
+        "calculator",
+        "calculator",
+        "calculator"
+      ],
+      "tool_calls": 5,
+      "tool_errors": 0,
+      "induced_failures": 0,
+      "recovered": false,
+      "finished": true,
+      "latency_s": 439.188,
+      "run_dir": "D:\\AI_agent\\agentic_research_brief\\runs\\20261201T092749Z-lunch-and-taxi"
+    },
+    {
+      "goal": "Using Wikipedia, report the James Webb Space Telescope launch date and the diameter of its primary mirror. Convert that diameter from meters to centimeters with the calculator. Cite the Wikipedia URL you used.",
+      "model": "qwen2.5:7b",
+      "tools_used": [
+        "wiki_search",
+        "wiki_search",
+        "calculator"
+      ],
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "induced_failures": 0,
+      "recovered": false,
+      "finished": true,
+      "latency_s": 466.906,
+      "run_dir": "D:\\AI_agent\\agentic_research_brief\\runs\\20261201T093508Z-webb-mirror"
+    },
+    {
+      "goal": "Find a short public description of the Python programming language and the year it was first released. If search fails, recover with another public source and say what failed.",
+      "model": "qwen2.5:7b",
+      "tools_used": [
+        "web_search",
+        "wiki_search"
+      ],
+      "tool_calls": 2,
+      "tool_errors": 1,
+      "induced_failures": 1,
+      "recovered": true,
+      "finished": true,
+      "latency_s": 288.316,
+      "run_dir": "D:\\AI_agent\\agentic_research_brief\\runs\\20261201T094255Z-python-origin-with-failure"
+    },
+    {
+      "goal": "A team of 6 spends 18 dollars each on lunch and 7.50 dollars each on coffee. They also share one 40 dollar taxi. What is the grand total, and what does each person pay if the whole bill is split evenly? Use the calculator for the figures and show the expressions.",
+      "model": "qwen2.5:7b",
+      "tools_used": [
+        "calculator",
+        "calculator",
+        "calculator",
+        "calculator",
+        "calculator"
+      ],
+      "tool_calls": 5,
+      "tool_errors": 0,
+      "induced_failures": 0,
+      "recovered": false,
+      "finished": true,
+      "latency_s": 590.694,
+      "run_dir": "D:\\AI_agent\\agentic_research_brief\\runs\\20261201T095725Z-run"
+    },
+    {
+      "goal": "A team of 6 spends 18 dollars each on lunch and 7.50 dollars each on coffee. They also share one 40 dollar taxi. What is the grand total, and what does each person pay if the whole bill is split evenly? Use the calculator for the figures and show the expressions.",
+      "model": "qwen2.5:7b",
+      "tools_used": [
+        "calculator",
+        "calculator",
+        "calculator",
+        "calculator",
+        "calculator"
+      ],
+      "tool_calls": 5,
+      "tool_errors": 0,
+      "induced_failures": 0,
+      "recovered": false,
+      "finished": true,
+      "latency_s": 554.477,
+      "run_dir": "D:\\AI_agent\\agentic_research_brief\\runs\\20261201T104643Z-lunch-and-taxi"
+    },
+    {
+      "goal": "Using Wikipedia, report the James Webb Space Telescope launch date and the diameter of its primary mirror. Convert that diameter from meters to centimeters with the calculator. Cite the Wikipedia URL you used.",
+      "model": "qwen2.5:7b",
+      "tools_used": [
+        "wiki_search",
+        "wiki_search",
+        "calculator"
+      ],
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "induced_failures": 0,
+      "recovered": false,
+      "finished": true,
+      "latency_s": 464.845,
+      "run_dir": "D:\\AI_agent\\agentic_research_brief\\runs\\20261201T105558Z-webb-mirror"
+    },
+    {
+      "goal": "Find a short public description of the Python programming language and the year it was first released. If search fails, recover with another public source and say what failed.",
+      "model": "qwen2.5:7b",
+      "tools_used": [
+        "web_search",
+        "wiki_search",
+        "wiki_search"
+      ],
+      "tool_calls": 3,
+      "tool_errors": 1,
+      "induced_failures": 1,
+      "recovered": true,
+      "finished": true,
+      "latency_s": 391.376,
+      "run_dir": "D:\\AI_agent\\agentic_research_brief\\runs\\20261201T110343Z-python-origin-with-failure"
+    }
+  ],
+  "scores": [
+    {
+      "id": "lunch-and-taxi",
+      "precision": 1.0,
+      "recall": 1.0,
+      "recovery_required": false,
+      "recovery_ok": true,
+      "answer_ok": true,
+      "required_values": [
+        "193",
+        "32.17"
+      ],
+      "missing_values": [],
+      "expected_tools": [
+        "calculator"
+      ],
+      "tools_used": [
+        "calculator",
+        "calculator",
+        "calculator",
+        "calculator",
+        "calculator"
+      ],
+      "passed": true
+    },
+    {
+      "id": "webb-mirror",
+      "precision": 1.0,
+      "recall": 1.0,
+      "recovery_required": false,
+      "recovery_ok": true,
+      "answer_ok": true,
+      "required_values": [],
+      "missing_values": [],
+      "expected_tools": [
+        "calculator",
+        "wiki_search"
+      ],
+      "tools_used": [
+        "wiki_search",
+        "wiki_search",
+        "calculator"
+      ],
+      "passed": true
+    },
+    {
+      "id": "python-origin-with-failure",
+      "precision": 0.333,
+      "recall": 1.0,
+      "recovery_required": true,
+      "recovery_ok": true,
+      "answer_ok": true,
+      "required_values": [],
+      "missing_values": [],
+      "expected_tools": [
+        "web_search"
+      ],
+      "tools_used": [
+        "web_search",
+        "wiki_search",
+        "wiki_search"
+      ],
+      "passed": true
+    }
+  ],
+  "aggregate": {
+    "cases": 3,
+    "macro_precision": 0.778,
+    "macro_recall": 1.0,
+    "passed": 3
+  }
+}

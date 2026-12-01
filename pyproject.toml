@@ -1,0 +1,17 @@
+[project]
+name = "agentic-research-brief"
+version = "1.0.0"
+description = "Autonomous research agent that plans, calls tools, recovers from tool failures, and writes a sourced brief."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+agentic-brief = "agentic_brief.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

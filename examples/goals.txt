@@ -1,0 +1,5 @@
+Research the public web and write a one-page competitive brief on Notion versus Coda. Name two product differences you can support with a source URL, and do not invent pricing.
+
+Plan a 3-day trip to Lisbon for one person, budget 700 USD including a 180 USD flight. Look up three publicly described sights and use the calculator to show what remains after the flight if lodging is 90 USD per night.
+
+Given https://raw.githubusercontent.com/pallets/flask/main/README.md , fetch that file and list two setup steps a new contributor would follow. If the fetch fails, say so and try the HTML project page instead.

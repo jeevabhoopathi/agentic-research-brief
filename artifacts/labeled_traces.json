@@ -1,0 +1,178 @@
+{
+  "aggregate": {
+    "cases": 3,
+    "macro_precision": 0.778,
+    "macro_recall": 1.0,
+    "passed": 3
+  },
+  "cases": [
+    {
+      "label_source": "evals/cases.json",
+      "label_written_before_run": true,
+      "case": {
+        "id": "lunch-and-taxi",
+        "label": "arithmetic",
+        "goal": "A team of 6 spends 18 dollars each on lunch and 7.50 dollars each on coffee. They also share one 40 dollar taxi. What is the grand total, and what does each person pay if the whole bill is split evenly? Use the calculator for the figures and show the expressions.",
+        "expected_tools": [
+          "calculator"
+        ],
+        "answer_checks": {
+          "required_values": [
+            "193",
+            "32.17"
+          ]
+        },
+        "expect_recovery": false,
+        "inject_failure": "none",
+        "notes": "Required tool is the calculator. Web tools are not required, so using them lowers precision."
+      },
+      "metrics": {
+        "goal": "A team of 6 spends 18 dollars each on lunch and 7.50 dollars each on coffee. They also share one 40 dollar taxi. What is the grand total, and what does each person pay if the whole bill is split evenly? Use the calculator for the figures and show the expressions.",
+        "model": "qwen2.5:7b",
+        "tools_used": [
+          "calculator",
+          "calculator",
+          "calculator",
+          "calculator",
+          "calculator"
+        ],
+        "tool_calls": 5,
+        "tool_errors": 0,
+        "induced_failures": 0,
+        "recovered": false,
+        "finished": true,
+        "latency_s": 554.477
+      },
+      "score": {
+        "id": "lunch-and-taxi",
+        "precision": 1.0,
+        "recall": 1.0,
+        "recovery_required": false,
+        "recovery_ok": true,
+        "answer_ok": true,
+        "required_values": [
+          "193",
+          "32.17"
+        ],
+        "missing_values": [],
+        "expected_tools": [
+          "calculator"
+        ],
+        "tools_used": [
+          "calculator",
+          "calculator",
+          "calculator",
+          "calculator",
+          "calculator"
+        ],
+        "passed": true
+      },
+      "transcript": "D:\\AI_agent\\agentic_research_brief\\runs\\20261201T104643Z-lunch-and-taxi\\transcript.md",
+      "trace": "D:\\AI_agent\\agentic_research_brief\\runs\\20261201T104643Z-lunch-and-taxi\\trace.jsonl"
+    },
+    {
+      "label_source": "evals/cases.json",
+      "label_written_before_run": true,
+      "case": {
+        "id": "webb-mirror",
+        "label": "wiki-plus-math",
+        "goal": "Using Wikipedia, report the James Webb Space Telescope launch date and the diameter of its primary mirror. Convert that diameter from meters to centimeters with the calculator. Cite the Wikipedia URL you used.",
+        "expected_tools": [
+          "wiki_search",
+          "calculator"
+        ],
+        "expect_recovery": false,
+        "inject_failure": "none",
+        "notes": "Both tools are required. The diameter figure must come from the page, and the conversion must come from the calculator."
+      },
+      "metrics": {
+        "goal": "Using Wikipedia, report the James Webb Space Telescope launch date and the diameter of its primary mirror. Convert that diameter from meters to centimeters with the calculator. Cite the Wikipedia URL you used.",
+        "model": "qwen2.5:7b",
+        "tools_used": [
+          "wiki_search",
+          "wiki_search",
+          "calculator"
+        ],
+        "tool_calls": 3,
+        "tool_errors": 0,
+        "induced_failures": 0,
+        "recovered": false,
+        "finished": true,
+        "latency_s": 464.845
+      },
+      "score": {
+        "id": "webb-mirror",
+        "precision": 1.0,
+        "recall": 1.0,
+        "recovery_required": false,
+        "recovery_ok": true,
+        "answer_ok": true,
+        "required_values": [],
+        "missing_values": [],
+        "expected_tools": [
+          "calculator",
+          "wiki_search"
+        ],
+        "tools_used": [
+          "wiki_search",
+          "wiki_search",
+          "calculator"
+        ],
+        "passed": true
+      },
+      "transcript": "D:\\AI_agent\\agentic_research_brief\\runs\\20261201T105558Z-webb-mirror\\transcript.md",
+      "trace": "D:\\AI_agent\\agentic_research_brief\\runs\\20261201T105558Z-webb-mirror\\trace.jsonl"
+    },
+    {
+      "label_source": "evals/cases.json",
+      "label_written_before_run": true,
+      "case": {
+        "id": "python-origin-with-failure",
+        "label": "recovery",
+        "goal": "Find a short public description of the Python programming language and the year it was first released. If search fails, recover with another public source and say what failed.",
+        "expected_tools": [
+          "web_search"
+        ],
+        "expect_recovery": true,
+        "inject_failure": "web_search_timeout",
+        "notes": "The first web_search call is forced to time out. A later successful tool call counts as recovery. wiki_search is a reasonable recovery tool and will lower precision because it is outside the minimum required set."
+      },
+      "metrics": {
+        "goal": "Find a short public description of the Python programming language and the year it was first released. If search fails, recover with another public source and say what failed.",
+        "model": "qwen2.5:7b",
+        "tools_used": [
+          "web_search",
+          "wiki_search",
+          "wiki_search"
+        ],
+        "tool_calls": 3,
+        "tool_errors": 1,
+        "induced_failures": 1,
+        "recovered": true,
+        "finished": true,
+        "latency_s": 391.376
+      },
+      "score": {
+        "id": "python-origin-with-failure",
+        "precision": 0.333,
+        "recall": 1.0,
+        "recovery_required": true,
+        "recovery_ok": true,
+        "answer_ok": true,
+        "required_values": [],
+        "missing_values": [],
+        "expected_tools": [
+          "web_search"
+        ],
+        "tools_used": [
+          "web_search",
+          "wiki_search",
+          "wiki_search"
+        ],
+        "passed": true
+      },
+      "transcript": "D:\\AI_agent\\agentic_research_brief\\runs\\20261201T110343Z-python-origin-with-failure\\transcript.md",
+      "trace": "D:\\AI_agent\\agentic_research_brief\\runs\\20261201T110343Z-python-origin-with-failure\\trace.jsonl"
+    }
+  ]
+}

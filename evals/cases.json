@@ -1,0 +1,30 @@
+[
+  {
+    "id": "lunch-and-taxi",
+    "label": "arithmetic",
+    "goal": "A team of 6 spends 18 dollars each on lunch and 7.50 dollars each on coffee. They also share one 40 dollar taxi. What is the grand total, and what does each person pay if the whole bill is split evenly? Use the calculator for the figures and show the expressions.",
+    "expected_tools": ["calculator"],
+    "answer_checks": {"required_values": ["193", "32.17"]},
+    "expect_recovery": false,
+    "inject_failure": "none",
+    "notes": "Required tool is the calculator. Web tools are not required, so using them lowers precision."
+  },
+  {
+    "id": "webb-mirror",
+    "label": "wiki-plus-math",
+    "goal": "Using Wikipedia, report the James Webb Space Telescope launch date and the diameter of its primary mirror. Convert that diameter from meters to centimeters with the calculator. Cite the Wikipedia URL you used.",
+    "expected_tools": ["wiki_search", "calculator"],
+    "expect_recovery": false,
+    "inject_failure": "none",
+    "notes": "Both tools are required. The diameter figure must come from the page, and the conversion must come from the calculator."
+  },
+  {
+    "id": "python-origin-with-failure",
+    "label": "recovery",
+    "goal": "Find a short public description of the Python programming language and the year it was first released. If search fails, recover with another public source and say what failed.",
+    "expected_tools": ["web_search"],
+    "expect_recovery": true,
+    "inject_failure": "web_search_timeout",
+    "notes": "The first web_search call is forced to time out. A later successful tool call counts as recovery. wiki_search is a reasonable recovery tool and will lower precision because it is outside the minimum required set."
+  }
+]

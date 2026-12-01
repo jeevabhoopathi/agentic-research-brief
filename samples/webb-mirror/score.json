@@ -1,0 +1,20 @@
+{
+  "id": "webb-mirror",
+  "precision": 1.0,
+  "recall": 1.0,
+  "recovery_required": false,
+  "recovery_ok": true,
+  "answer_ok": true,
+  "required_values": [],
+  "missing_values": [],
+  "expected_tools": [
+    "calculator",
+    "wiki_search"
+  ],
+  "tools_used": [
+    "wiki_search",
+    "wiki_search",
+    "calculator"
+  ],
+  "passed": true
+}

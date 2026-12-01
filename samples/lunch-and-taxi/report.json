@@ -1,0 +1,63 @@
+{
+  "title": "Team Lunch and Coffee Expenses",
+  "summary": "The team's total expenses are $193, and each person pays $32.17 when the bill is split evenly.",
+  "findings": [
+    {
+      "claim": "Total lunch cost",
+      "evidence": "108",
+      "source": "calculator"
+    },
+    {
+      "claim": "Total coffee cost",
+      "evidence": "45",
+      "source": "calculator"
+    },
+    {
+      "claim": "Total shared taxi cost",
+      "evidence": "40",
+      "source": "calculator"
+    },
+    {
+      "claim": "Grand total",
+      "evidence": "193",
+      "source": "calculator"
+    },
+    {
+      "claim": "Per-person share",
+      "evidence": "32.17",
+      "source": "calculator"
+    }
+  ],
+  "calculations": [
+    {
+      "expression": "6 * 18",
+      "result": 108,
+      "why": "Total lunch cost for the team."
+    },
+    {
+      "expression": "6 * 7.50",
+      "result": 45,
+      "why": "Total coffee cost for the team."
+    },
+    {
+      "expression": "40",
+      "result": 40,
+      "why": "Total shared taxi cost."
+    },
+    {
+      "expression": "108 + 45 + 40",
+      "result": 193,
+      "why": "Grand total."
+    },
+    {
+      "expression": "193 / 6",
+      "result": 32.166667,
+      "why": "Per-person share."
+    }
+  ],
+  "uncertainties": [],
+  "failures_and_recovery": [],
+  "sources": [
+    "https://www.calculator.net/"
+  ]
+}

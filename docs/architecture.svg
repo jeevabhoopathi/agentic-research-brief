@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="760" viewBox="0 0 1180 760">
+  <rect width="1180" height="760" fill="#f8fafc"/>
+  <text x="40" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">Research brief agent</text>
+  <text x="40" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">The model writes the plan, chooses tools, and writes the brief. The orchestrator only checks JSON, dispatches tools, and stores the trace.</text>
+
+  <rect x="40" y="100" width="150" height="64" rx="10" fill="#e2e8f0" stroke="#334155"/>
+  <text x="115" y="128" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="650" fill="#0f172a">User goal</text>
+  <text x="115" y="148" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">CLI text</text>
+
+  <rect x="250" y="100" width="170" height="64" rx="10" fill="#e2e8f0" stroke="#334155"/>
+  <text x="335" y="128" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="650" fill="#0f172a">CLI</text>
+  <text x="335" y="148" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">run / eval / monitor</text>
+
+  <rect x="480" y="88" width="250" height="88" rx="10" fill="#fef3c7" stroke="#b45309"/>
+  <text x="605" y="120" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Orchestrator</text>
+  <text x="605" y="142" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">plan first, then one action</text>
+  <text x="605" y="160" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">per turn, stop at a budget</text>
+
+  <rect x="790" y="88" width="210" height="88" rx="10" fill="#dbeafe" stroke="#1d4ed8"/>
+  <text x="895" y="120" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">LLM</text>
+  <text x="895" y="142" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">OpenAI-compatible API</text>
+  <text x="895" y="160" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">returns plan / tool / final</text>
+
+  <rect x="480" y="230" width="250" height="70" rx="10" fill="#fef3c7" stroke="#b45309"/>
+  <text x="605" y="258" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">JSON check</text>
+  <text x="605" y="280" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">bad JSON is sent back to the model</text>
+
+  <rect x="300" y="360" width="200" height="70" rx="10" fill="#fee2e2" stroke="#b91c1c"/>
+  <text x="400" y="388" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Failure injector</text>
+  <text x="400" y="410" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">optional, one call only</text>
+
+  <rect x="560" y="350" width="220" height="90" rx="10" fill="#dcfce7" stroke="#15803d"/>
+  <text x="670" y="382" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Tool router</text>
+  <text x="670" y="404" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">unknown tool becomes an</text>
+  <text x="670" y="422" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">observation, not a crash</text>
+
+  <rect x="80" y="500" width="180" height="72" rx="10" fill="#dcfce7" stroke="#15803d"/>
+  <text x="170" y="530" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">web_search</text>
+  <text x="170" y="550" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">DuckDuckGo HTML</text>
+
+  <rect x="290" y="500" width="180" height="72" rx="10" fill="#dcfce7" stroke="#15803d"/>
+  <text x="380" y="530" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">wiki_search</text>
+  <text x="380" y="550" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">Wikipedia API</text>
+
+  <rect x="500" y="500" width="180" height="72" rx="10" fill="#dcfce7" stroke="#15803d"/>
+  <text x="590" y="530" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">fetch_page</text>
+  <text x="590" y="550" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">public http(s) text</text>
+
+  <rect x="710" y="500" width="180" height="72" rx="10" fill="#dcfce7" stroke="#15803d"/>
+  <text x="800" y="530" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">calculator</text>
+  <text x="800" y="550" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">restricted arithmetic</text>
+
+  <rect x="930" y="500" width="200" height="150" rx="10" fill="#f1f5f9" stroke="#475569"/>
+  <text x="1030" y="532" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Trace and report</text>
+  <text x="1030" y="558" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">transcript.md</text>
+  <text x="1030" y="578" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">trace.jsonl</text>
+  <text x="1030" y="598" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">report.md / report.json</text>
+  <text x="1030" y="624" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">monitoring_report</text>
+
+  <path d="M190 132 H250" stroke="#0f172a" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M420 132 H480" stroke="#0f172a" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M730 132 H790" stroke="#0f172a" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M790 150 H750" stroke="#1d4ed8" stroke-width="1.6" fill="none" marker-end="url(#arrowBlue)"/>
+  <path d="M605 176 V230" stroke="#0f172a" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M605 300 V350" stroke="#0f172a" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M560 395 H500" stroke="#b91c1c" stroke-width="1.6" fill="none" marker-end="url(#arrowRed)"/>
+  <path d="M670 440 V500" stroke="#15803d" stroke-width="1.6" fill="none"/>
+  <path d="M670 500 H170 V572" stroke="#15803d" stroke-width="1.4" fill="none"/>
+  <path d="M670 500 H380 V572" stroke="#15803d" stroke-width="1.4" fill="none"/>
+  <path d="M670 500 H590 V572" stroke="#15803d" stroke-width="1.4" fill="none"/>
+  <path d="M670 500 H800 V572" stroke="#15803d" stroke-width="1.4" fill="none"/>
+  <path d="M890 536 H930" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+
+  <text x="40" y="640" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">Control flow: goal, then a plan from the model, then tool calls. Each observation goes back to the model. On a timeout or a bad page, the model retries, switches tools, or records the failure. Eval reads the trace and scores tool precision, recall, and recovery against evals/cases.json.</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+</svg>

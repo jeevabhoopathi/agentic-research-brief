@@ -1,0 +1,15 @@
+{
+  "goal": "Find a short public description of the Python programming language and the year it was first released. If search fails, recover with another public source and say what failed.",
+  "model": "qwen2.5:7b",
+  "tools_used": [
+    "web_search",
+    "wiki_search",
+    "wiki_search"
+  ],
+  "tool_calls": 3,
+  "tool_errors": 1,
+  "induced_failures": 1,
+  "recovered": true,
+  "finished": true,
+  "latency_s": 391.376
+}

@@ -1,0 +1,24 @@
+{
+  "id": "lunch-and-taxi",
+  "precision": 1.0,
+  "recall": 1.0,
+  "recovery_required": false,
+  "recovery_ok": true,
+  "answer_ok": true,
+  "required_values": [
+    "193",
+    "32.17"
+  ],
+  "missing_values": [],
+  "expected_tools": [
+    "calculator"
+  ],
+  "tools_used": [
+    "calculator",
+    "calculator",
+    "calculator",
+    "calculator",
+    "calculator"
+  ],
+  "passed": true
+}

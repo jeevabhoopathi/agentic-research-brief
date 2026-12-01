@@ -1,0 +1,23 @@
+{
+  "title": "James Webb Space Telescope Launch Date and Mirror Diameter",
+  "summary": "The James Webb Space Telescope was launched on December 25, 2021, and its primary mirror has a diameter of 6.5 meters, which is equivalent to 650 centimeters.",
+  "findings": [
+    {
+      "claim": "The James Webb Space Telescope was launched on December 25, 2021.",
+      "evidence": "The telescope was launched on 25 December 2021 on an Ariane 5 rocket from Kourou, French Guiana.",
+      "source": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+    }
+  ],
+  "calculations": [
+    {
+      "expression": "6.5 * 100",
+      "result": 650,
+      "why": "To convert the diameter of the primary mirror from meters to centimeters"
+    }
+  ],
+  "uncertainties": [],
+  "failures_and_recovery": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+  ]
+}
